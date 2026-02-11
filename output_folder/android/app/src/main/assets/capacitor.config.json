@@ -1,0 +1,6 @@
+{
+	"appId": "com.example.apd",
+	"appName": "APD 2.0",
+	"webDir": "dist",
+	"bundledWebRuntime": false
+}
